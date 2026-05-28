@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Farmers Problems & Solutions</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background: linear-gradient(120deg,#e8f5e9,#c8e6c9,#f1f8e9,#dcedc8);
+  background-size:300% 300%;
+  animation:moveBg 10s ease infinite;
+  color:#222;
+  line-height:1.7;
+}
+
+@keyframes moveBg{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+/* HEADER */
+header{
+  background:
+  linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.4)),
+  url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1600&q=80');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  text-align:center;
+  padding:90px 20px;
+}
+
+header h1{
+  font-size:55px;
+}
+
+header p{
+  font-size:20px;
+  max-width:900px;
+  margin:auto;
+}
+
+/* BUTTONS */
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 25px;
+  background:#ffeb3b;
+  color:#1b5e20;
+  border:none;
+  border-radius:30px;
+  font-weight:bold;
+  cursor:pointer;
+  margin:5px;
+}
+
+/* NAV */
+nav{
+  background:#145a18;
+  padding:15px;
+  text-align:center;
+  position:sticky;
+  top:0;
+}
+
+nav a{
+  color:white;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* CONTAINER */
+.container{
+  width:92%;
+  max-width:1200px;
+  margin:auto;
+  padding:40px 0;
+}
+
+/* MOTIVATION */
+.motivation{
+  background:linear-gradient(135deg,#43a047,#66bb6a);
+  color:white;
+  padding:40px;
+  text-align:center;
+  border-radius:20px;
+  margin-bottom:30px;
+}
+
+/* CARD */
+.card{
+  background:rgba(255,255,255,0.95);
+  margin-bottom:35px;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  border-left:10px solid #43a047;
+}
+
+/* TITLE */
+.problem-title{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:28px;
+}
+
+.problem-title img{
+  width:32px;
+  height:32px;
+}
+
+/* TEXT */
+.section-title{
+  margin-top:15px;
+  font-weight:bold;
+  color:#2e7d32;
+}
+
+ul{
+  margin-left:25px;
+}
+
+li{
+  margin:8px 0;
+}
+
+/* TIP */
+.tip{
+  background:#e8f5e9;
+  padding:12px;
+  border-left:5px solid #1b5e20;
+  margin-top:15px;
+  border-radius:8px;
+  font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+  background:#0d3b12;
+  color:white;
+  text-align:center;
+  padding:25px;
+  margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+<h1 id="title">🌾 Farmers Problems & Solutions 🌾</h1>
+
+<p id="desc">
+Helping farmers with awareness, solutions & agricultural knowledge
+</p>
+
+<button class="btn" onclick="setEnglish()">English</button>
+<button class="btn" onclick="setMarathi()">मराठी</button>
+
+</header>
+
+<!-- NAV -->
+<nav>
+<a href="#climate" id="nav1">Climate</a>
+<a href="#pests" id="nav2">Pests</a>
+<a href="#soil" id="nav3">Soil</a>
+<a href="#water" id="nav4">Water</a>
+<a href="#market" id="nav5">Market</a>
+<a href="#technology" id="nav6">Technology</a>
+</nav>
+
+<div class="container">
+
+<div class="motivation">
+<h2 id="motTitle">🌱 Farmers Feed the World 🌱</h2>
+<p id="motText">Respect farmers and support agriculture for a better future.</p>
+</div>
+
+<!-- CLIMATE -->
+<div class="card">
+
+<h2 class="problem-title">
+<img src="https://cdn-icons-png.flaticon.com/512/4814/4814847.png">
+<span id="c1">Climate Problems</span>
+</h2>
+
+<p id="c2">Extreme weather affects crop production.</p>
+
+<div class="section-title" id="c3">Solutions</div>
+<ul id="c4">
+<li>Use climate-resistant seeds</li>
+<li>Check weather updates</li>
+<li>Use irrigation systems</li>
+</ul>
+
+<div class="tip" id="c5">Tip: Avoid extreme weather farming.</div>
+</div>
+
+<!-- PESTS -->
+<div class="card">
+
+<h2 class="problem-title">
+<img src="https://cdn-icons-png.flaticon.com/512/2821/2821637.png">
+<span id="p1">Pest Problems</span>
+</h2>
+
+<p id="p2">Pests destroy crops quickly.</p>
+
+<div class="section-title" id="p3">Solutions</div>
+<ul id="p4">
+<li>Use organic pesticides</li>
+<li>Crop rotation</li>
+<li>Monitor fields</li>
+</ul>
+
+<div class="tip" id="p5">Tip: Use natural pest control.</div>
+</div>
+
+<!-- SOIL -->
+<div class="card">
+
+<h2 class="problem-title">
+<img src="https://cdn-icons-png.flaticon.com/512/766/766154.png">
+<span id="s1">Soil Problems</span>
+</h2>
+
+<p id="s2">Soil fertility is decreasing.</p>
+
+<div class="section-title" id="s3">Solutions</div>
+<ul id="s4">
+<li>Use organic manure</li>
+<li>Soil testing</li>
+<li>Reduce chemicals</li>
+</ul>
+
+<div class="tip" id="s5">Tip: Healthy soil gives better crops.</div>
+</div>
+
+<!-- WATER -->
+<div class="card">
+
+<h2 class="problem-title">
+<img src="https://cdn-icons-png.flaticon.com/512/728/728093.png">
+<span id="w1">Water Problems</span>
+</h2>
+
+<p id="w2">Water shortage affects farming.</p>
+
+<div class="section-title" id="w3">Solutions</div>
+<ul id="w4">
+<li>Drip irrigation</li>
+<li>Rainwater harvesting</li>
+<li>Save water</li>
+</ul>
+
+<div class="tip" id="w5">Tip: Save water for future.</div>
+</div>
+
+<!-- MARKET -->
+<div class="card">
+
+<h2 class="problem-title">
+<img src="https://cdn-icons-png.flaticon.com/512/2331/2331943.png">
+<span id="m1">Market Problems</span>
+</h2>
+
+<p id="m2">Low prices affect farmers.</p>
+
+<div class="section-title" id="m3">Solutions</div>
+<ul id="m4">
+<li>Use online markets</li>
+<li>Track prices</li>
+<li>Store crops</li>
+</ul>
+
+<div class="tip" id="m5">Tip: Sell at right time.</div>
+</div>
+
+<!-- TECHNOLOGY -->
+<div class="card">
+
+<h2 class="problem-title">
+<img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png">
+<span id="t1">Technology Problems</span>
+</h2>
+
+<p id="t2">Farmers lack modern tools.</p>
+
+<div class="section-title" id="t3">Solutions</div>
+<ul id="t4">
+<li>Use farming apps</li>
+<li>Learn modern methods</li>
+<li>Use smart tools</li>
+</ul>
+
+<div class="tip" id="t5">Tip: Technology improves farming.</div>
+</div>
+
+</div>
+
+<footer id="foot">
+🌾 Respect Farmers • Support Agriculture • Save Nature 🌾
+</footer>
+
+<!-- SCRIPT -->
+<script>
+
+function setMarathi(){
+
+document.getElementById("title").innerHTML = "🌾 शेतकरी समस्या व उपाय 🌾";
+document.getElementById("desc").innerHTML = "शेतकऱ्यांसाठी माहिती व आधुनिक शेती उपाय";
+
+document.getElementById("motTitle").innerHTML = "🌱 शेतकरी जगाचा आधार 🌱";
+document.getElementById("motText").innerHTML = "शेतकऱ्यांचा सन्मान करा आणि शेतीला साथ द्या";
+
+// Climate
+document.getElementById("c1").innerHTML="हवामान समस्या";
+document.getElementById("c2").innerHTML="अत्यधिक हवामानामुळे नुकसान होते";
+document.getElementById("c3").innerHTML="उपाय";
+document.getElementById("c5").innerHTML="सूचना: हवामान तपासा";
+
+// Pest
+document.getElementById("p1").innerHTML="कीड समस्या";
+document.getElementById("p2").innerHTML="कीड पिकांचे नुकसान करते";
+document.getElementById("p3").innerHTML="उपाय";
+document.getElementById("p5").innerHTML="सूचना: नैसर्गिक उपाय वापरा";
+
+// Soil
+document.getElementById("s1").innerHTML="माती समस्या";
+document.getElementById("s2").innerHTML="मातीची सुपीकता कमी होते";
+document.getElementById("s3").innerHTML="उपाय";
+document.getElementById("s5").innerHTML="सूचना: सेंद्रिय शेती करा";
+
+// Water
+document.getElementById("w1").innerHTML="पाणी समस्या";
+document.getElementById("w2").innerHTML="पाण्याची कमतरता";
+document.getElementById("w3").innerHTML="उपाय";
+document.getElementById("w5").innerHTML="सूचना: पाणी वाचवा";
+
+// Market
+document.getElementById("m1").innerHTML="बाजार समस्या";
+document.getElementById("m2").innerHTML="कमी दरामुळे नुकसान";
+document.getElementById("m3").innerHTML="उपाय";
+document.getElementById("m5").innerHTML="सूचना: योग्य वेळी विक्री करा";
+
+// Tech
+document.getElementById("t1").innerHTML="तंत्रज्ञान समस्या";
+document.getElementById("t2").innerHTML="आधुनिक साधने नाहीत";
+document.getElementById("t3").innerHTML="उपाय";
+document.getElementById("t5").innerHTML="सूचना: आधुनिक तंत्र वापरा";
+
+document.getElementById("foot").innerHTML =
+"🌾 शेतकऱ्यांचा सन्मान करा • शेतीला साथ द्या • निसर्ग वाचवा 🌾";
+
+}
+
+function setEnglish(){
+location.reload();
+}
+
+</script>
+
+</body>
+</html>
